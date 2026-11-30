@@ -1,73 +1,55 @@
-using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Serialization;
 
 public class PauseMenuManager : MonoBehaviour
 {
-    public static bool IsPaused { get; private set; }
-
+    [Header("Referências")]
     [FormerlySerializedAs("painel")]
+    [Tooltip("Painel do menu de pausa.")]
     [SerializeField] private GameObject pausePanel;
-
-    // O Cinemachine reativa a ação Look sozinho (AutoEnableInputs), então desligamos o controlador
-    [SerializeField] private CinemachineInputAxisController cameraInput;
+    [Tooltip("Se vazio, é buscado na cena.")]
+    [SerializeField] private GameplayLock gameplayLock;
 
     private InputAction pauseAction;
-    private InputActionMap playerMap;
+    private bool isPaused;
 
     private void Awake()
     {
         pauseAction = InputSystem.actions.FindAction("System/Pause", throwIfNotFound: true);
-        playerMap = InputSystem.actions.FindActionMap("Player", throwIfNotFound: true);
 
-        if (cameraInput == null)
-            cameraInput = FindAnyObjectByType<CinemachineInputAxisController>();
+        if (gameplayLock == null)
+            gameplayLock = FindAnyObjectByType<GameplayLock>();
     }
 
     private void Update()
     {
-        if (pauseAction.WasPressedThisFrame())
-        {
-            SetPaused(!IsPaused);
-        }
+        if (!pauseAction.WasPressedThisFrame()) return;
+
+        SetPaused(!isPaused);
     }
 
     public void SetPaused(bool paused)
     {
-        IsPaused = paused;
+        isPaused = paused;
 
         if (pausePanel != null)
             pausePanel.SetActive(paused);
 
-        Time.timeScale = paused ? 0f : 1f;
-
-        // Desliga todo o input de gameplay (mover, mirar, atirar, interagir) enquanto pausado
-        if (paused)
+        if (gameplayLock != null)
         {
-            playerMap.Disable();
+            if (paused)
+            {
+                gameplayLock.Lock(this);
+            }
+            else
+            {
+                gameplayLock.Unlock(this);
+            }
         }
-        else
-        {
-            playerMap.Enable();
-        }
-
-        if (cameraInput != null)
-            cameraInput.enabled = !paused;
 
         // Libera o cursor para poder clicar no painel enquanto pausado
         Cursor.lockState = paused ? CursorLockMode.None : CursorLockMode.Locked;
         Cursor.visible = paused;
-    }
-
-    private void OnDestroy()
-    {
-        // Evita que o jogo continue pausado ao trocar de cena
-        if (IsPaused)
-        {
-            IsPaused = false;
-            Time.timeScale = 1f;
-            playerMap.Enable();
-        }
     }
 }
