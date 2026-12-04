@@ -8,7 +8,7 @@ public class ItemColetavel : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        itemHasAdded = inventory.AdicionarItem(itemData);
+        itemHasAdded = inventory.TryAdd(itemData);
 
         if (itemHasAdded)
         {

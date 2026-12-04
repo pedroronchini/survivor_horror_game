@@ -5,20 +5,20 @@ public class InventoryUI : MonoBehaviour
     [SerializeField] private InventoryData inventory;
     private InventorySlotUI[] inventorySlots;
 
-    private void Awake() 
+    private void Awake()
     {
         inventorySlots = GetComponentsInChildren<InventorySlotUI>();
     }
 
-    private void OnEnable() 
+    private void OnEnable()
     {
-        this.RefreshUI();
-        inventory.hasChanged += this.RefreshUI;
+        RefreshUI();
+        inventory.Changed += RefreshUI;
     }
 
-    private void OnDisable() 
+    private void OnDisable()
     {
-        inventory.hasChanged -= this.RefreshUI;
+        inventory.Changed -= RefreshUI;
     }
 
     private void RefreshUI()
@@ -26,7 +26,7 @@ public class InventoryUI : MonoBehaviour
         for (int i = 0; i < inventorySlots.Length; i++)
         {
             // A UI pode ter mais slots que o inventário atual (ex.: após upgrade de capacidade)
-            var slot = i < inventory.slots.Count ? inventory.slots[i] : null;
+            var slot = i < inventory.Slots.Count ? inventory.Slots[i] : null;
             inventorySlots[i].UpdateUI(slot);
         }
     }

@@ -12,5 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02511a0ac791f1044a46c2f38585bf6b, type: 3}
   m_Name: PlayerInventory
   m_EditorClassIdentifier: Assembly-CSharp::InventoryData
-  currentMaxSlots: 6
-  absoluteMaxSlots: 10
+  capacity: 6

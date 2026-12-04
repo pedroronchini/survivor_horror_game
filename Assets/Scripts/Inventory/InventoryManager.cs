@@ -4,7 +4,8 @@ public class InventoryManager : MonoBehaviour
 {
     public InventoryData inventory;
 
-    private void Awake() {
-        inventory.InicializarSlots();
+    private void Awake()
+    {
+        inventory.Initialize();
     }
 }

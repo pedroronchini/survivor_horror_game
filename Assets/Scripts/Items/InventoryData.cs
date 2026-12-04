@@ -1,53 +1,75 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Serialization;
 
-[CreateAssetMenu(fileName = "New Inventory", menuName = "Inventory/InventoryData")]
+[CreateAssetMenu(fileName = "Inventory", menuName = "Game/Inventory")]
 public class InventoryData : ScriptableObject
 {
-    // Estado de runtime: não é serializado, então jogar no Editor não altera o asset
-    [NonSerialized] public List<InventorySlot> slots = new List<InventorySlot>();
-    public int currentMaxSlots = 6;
-    public int absoluteMaxSlots = 10;
-    public event Action hasChanged;
+    [Header("Capacidade")]
+    [Tooltip("Quantidade de espaços da mochila.")]
+    [SerializeField, FormerlySerializedAs("currentMaxSlots"), Min(1)] private int capacity;
 
-    public void InicializarSlots()
+    // Estado de runtime: não é serializado, então jogar no Editor não altera o asset
+    [NonSerialized] private readonly List<InventorySlot> slots = new List<InventorySlot>();
+
+    public IReadOnlyList<InventorySlot> Slots => slots;
+
+    public event Action Changed;
+
+    public void Initialize()
     {
         slots.Clear();
 
-        for (int i = 0; i < currentMaxSlots; i++)
+        for (int i = 0; i < capacity; i++)
         {
             slots.Add(new InventorySlot());
         }
 
-        hasChanged?.Invoke();
+        Changed?.Invoke();
     }
 
-    public bool AdicionarItem(ItemData item)
+    public bool TryAdd(ItemData item)
     {
-        if (item.IsStackable)
+        if (item == null) return false;
+
+        InventorySlot slot = FindStackSlot(item) ?? FindEmptySlot();
+
+        if (slot == null) return false;
+
+        if (slot.IsEmpty)
         {
-            foreach (var slot in slots)
-            {
-                if (slot.CanStack(item))
-                {
-                    slot.AddOne();
-                    hasChanged?.Invoke();
-                    return true;
-                }
-            }
+            slot.Fill(item, 1);
+        }
+        else
+        {
+            slot.AddOne();
         }
 
+        Changed?.Invoke();
+
+        return true;
+    }
+
+    private InventorySlot FindStackSlot(ItemData item)
+    {
+        foreach (var slot in slots)
+        {
+            if (slot.CanStack(item))
+                return slot;
+        }
+
+        return null;
+    }
+
+    private InventorySlot FindEmptySlot()
+    {
         foreach (var slot in slots)
         {
             if (slot.IsEmpty)
-            {
-                slot.Fill(item, 1);
-                hasChanged?.Invoke();
-                return true;
-            }
+                return slot;
         }
 
-        return false;
+        return null;
     }
 }
