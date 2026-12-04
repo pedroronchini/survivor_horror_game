@@ -26,6 +26,8 @@ public class PauseMenuManager : MonoBehaviour
     {
         if (!pauseAction.WasPressedThisFrame()) return;
 
+        if (!isPaused && gameplayLock != null && gameplayLock.IsLocked) return;
+
         SetPaused(!isPaused);
     }
 

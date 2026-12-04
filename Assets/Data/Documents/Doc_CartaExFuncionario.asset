@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1c97de8f6ce4cd4683219e508744899, type: 3}
+  m_Name: Doc_CartaExFuncionario
+  m_EditorClassIdentifier: Assembly-CSharp::DocumentData
+  title: Carta nunca enviada
+  body: "M\xE3e,\n\nDesculpe a demora para escrever. A pens\xE3o \xE9 simples, mas fica perto do trabalho: d\xE1 para ir a p\xE9 at\xE9 a empresa, l\xE1 no fim da Rua Norte.\n\nO trabalho anda estranho. Ningu\xE9m fala do fundador. O retrato dele sumiu do sagu\xE3o na semana em que eu cheguei, e quem pergunta por ele \xE9 transferido.\n\nAmanh\xE3 v\xE3o tirar o logotipo da fachada. Disseram que \xE9 reforma.\n\nAssim que eu puder, volto para casa.\n\nCom saudade,\nL."

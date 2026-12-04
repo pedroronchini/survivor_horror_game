@@ -43,7 +43,7 @@ public class PlayerInteraction : MonoBehaviour
 
     private void UpdateFocus()
     {
-        if (playerAiming != null && playerAiming.IsAiming)
+        if (!interactAction.enabled || playerAiming != null && playerAiming.IsAiming)
         {
             SetFocus(null);
             return;
