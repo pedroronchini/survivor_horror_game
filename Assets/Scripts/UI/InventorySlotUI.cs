@@ -1,5 +1,5 @@
-using UnityEngine;
 using TMPro;
+using UnityEngine;
 using UnityEngine.UI;
 
 public class InventorySlotUI : MonoBehaviour
@@ -12,11 +12,12 @@ public class InventorySlotUI : MonoBehaviour
     {
         if (slot != null && slot.item != null)
         {
-            textName.text = slot.item.itemName;
-            textQuantity.text = slot.item.isStackable ? slot.quantity.ToString() : "";
-            icon.sprite = slot.item.icon;
+            textName.text = slot.item.ItemName;
+            textQuantity.text = slot.item.IsStackable ? slot.quantity.ToString() : "";
+            icon.sprite = slot.item.Icon;
             icon.enabled = true;
-        } else
+        }
+        else
         {
             textName.text = "";
             textQuantity.text = "";

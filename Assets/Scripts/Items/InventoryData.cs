@@ -1,6 +1,6 @@
-using UnityEngine;
-using System.Collections.Generic;
 using System;
+using System.Collections.Generic;
+using UnityEngine;
 
 [CreateAssetMenu(fileName = "New Inventory", menuName = "Inventory/InventoryData")]
 public class InventoryData : ScriptableObject
@@ -25,11 +25,11 @@ public class InventoryData : ScriptableObject
 
     public bool AdicionarItem(ItemData item)
     {
-        if (item.isStackable)
+        if (item.IsStackable)
         {
             foreach (var slot in slots)
             {
-                if (slot.item == item && slot.quantity < item.maxStackSize)
+                if (slot.item == item && slot.quantity < item.MaxStackSize)
                 {
                     slot.quantity += 1;
                     hasChanged?.Invoke();
