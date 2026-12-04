@@ -29,9 +29,9 @@ public class InventoryData : ScriptableObject
         {
             foreach (var slot in slots)
             {
-                if (slot.item == item && slot.quantity < item.MaxStackSize)
+                if (slot.CanStack(item))
                 {
-                    slot.quantity += 1;
+                    slot.AddOne();
                     hasChanged?.Invoke();
                     return true;
                 }
@@ -40,10 +40,9 @@ public class InventoryData : ScriptableObject
 
         foreach (var slot in slots)
         {
-            if (slot.item == null)
+            if (slot.IsEmpty)
             {
-                slot.item = item;
-                slot.quantity = 1;
+                slot.Fill(item, 1);
                 hasChanged?.Invoke();
                 return true;
             }

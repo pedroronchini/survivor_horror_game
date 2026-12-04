@@ -10,11 +10,11 @@ public class InventorySlotUI : MonoBehaviour
 
     public void UpdateUI(InventorySlot slot)
     {
-        if (slot != null && slot.item != null)
+        if (slot != null && !slot.IsEmpty)
         {
-            textName.text = slot.item.ItemName;
-            textQuantity.text = slot.item.IsStackable ? slot.quantity.ToString() : "";
-            icon.sprite = slot.item.Icon;
+            textName.text = slot.Item.ItemName;
+            textQuantity.text = slot.Item.IsStackable ? slot.Quantity.ToString() : "";
+            icon.sprite = slot.Item.Icon;
             icon.enabled = true;
         }
         else
