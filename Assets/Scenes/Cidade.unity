@@ -9074,6 +9074,7 @@ GameObject:
   - component: {fileID: 1720441608}
   - component: {fileID: 1720441609}
   - component: {fileID: 1720441610}
+  - component: {fileID: 1720441611}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -9164,6 +9165,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameplayLock
   cameraInput: {fileID: 0}
+--- !u!114 &1720441611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1720441604}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74ee8852f1b900c49aee3d58f6f19b3c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameDifficulty
+  current: {fileID: 11400000, guid: 0a1859dc87e184540a0619a1f86e56c4, type: 2}
 --- !u!1 &1741533840
 GameObject:
   m_ObjectHideFlags: 0

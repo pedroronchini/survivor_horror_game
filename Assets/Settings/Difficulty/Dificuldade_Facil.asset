@@ -9,10 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f984a5ae43800640a59c631ded88909, type: 3}
-  m_Name: Erva Verde
-  m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  itemName: Erva Verde
-  description: Uma planta
-  isStackable: 1
-  maxStackSize: 10
+  m_Script: {fileID: 11500000, guid: c4da7719b5c80fc419f42bb6a5e8f7b0, type: 3}
+  m_Name: Dificuldade_Facil
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultySettings
+  includesExtraItems: 1

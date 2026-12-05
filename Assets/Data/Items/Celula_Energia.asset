@@ -10,9 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5f984a5ae43800640a59c631ded88909, type: 3}
-  m_Name: Chave
+  m_Name: Celula_Energia
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  itemName: Chave
-  description: Uma chave antiga. Talvez abra alguma porta
-  isStackable: 0
-  maxStackSize: 1
+  itemName: "C\xE9lula de energia"
+  description: "C\xE9lula de energia port\xE1til. Alimenta os terminais de registro para salvar o progresso."
+  icon: {fileID: 0}
+  isStackable: 1
+  maxStackSize: 5
