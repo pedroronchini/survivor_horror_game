@@ -2,10 +2,10 @@ using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class InventoryGridUI : MonoBehaviour
+public class InventoryGridUI : MonoBehaviour, IMenuPage
 {
     [Header("Dados")]
-    [Tooltip("Mochila do jogador(asset PlayerInventory)")]
+    [Tooltip("Mochila do jogador (asset PlayerInventory).")]
     [SerializeField] private InventoryData inventory;
 
     private InventorySlotUI[] slotViews;
@@ -29,7 +29,6 @@ public class InventoryGridUI : MonoBehaviour
         }
 
         Refresh();
-
     }
 
     private void OnDisable()
@@ -44,7 +43,7 @@ public class InventoryGridUI : MonoBehaviour
         }
     }
 
-    public void SelectFirst()
+    public void Focus()
     {
         if (slotViews.Length == 0) return;
 

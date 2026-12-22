@@ -5,11 +5,11 @@ using UnityEngine.InputSystem;
 public class InventoryMenu : MonoBehaviour
 {
     [Header("Referências")]
-    [Tooltip("Raiz da tela da mochila (MenuMochila)")]
+    [Tooltip("Raiz da tela da mochila (MenuMochila).")]
     [SerializeField] private GameObject menuRoot;
-    [Tooltip("Se vazio, é buscado na cena (inclusive desativado)")]
-    [SerializeField] private InventoryGridUI grid;
-    [Tooltip("Se vazio, é buscado na cena")]
+    [Tooltip("Se vazio, é buscado na cena (inclusive desativado).")]
+    [SerializeField] private MenuTabs tabs;
+    [Tooltip("Se vazio, é buscado na cena.")]
     [SerializeField] private GameplayLock gameplayLock;
 
     private InputAction inventoryAction;
@@ -22,8 +22,8 @@ public class InventoryMenu : MonoBehaviour
         if (gameplayLock == null)
             gameplayLock = FindAnyObjectByType<GameplayLock>();
 
-        if (grid == null)
-            grid = FindAnyObjectByType<InventoryGridUI>(FindObjectsInactive.Include);
+        if (tabs == null)
+            tabs = FindAnyObjectByType<MenuTabs>(FindObjectsInactive.Include);
 
         SetMenuVisible(false);
     }
@@ -48,7 +48,7 @@ public class InventoryMenu : MonoBehaviour
         isOpen = true;
         SetMenuVisible(true);
         if (gameplayLock != null) gameplayLock.Lock(this);
-        if (grid != null) grid.SelectFirst();
+        if (tabs != null) tabs.ShowFirstTab();
     }
 
     private void Close()
