@@ -12505,12 +12505,12 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1720441606}
-  - component: {fileID: 1720441605}
   - component: {fileID: 1720441607}
   - component: {fileID: 1720441608}
   - component: {fileID: 1720441609}
   - component: {fileID: 1720441610}
   - component: {fileID: 1720441611}
+  - component: {fileID: 1720441612}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -12518,19 +12518,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1720441605
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1720441604}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3a7b7c49ad2430740a29aa69f5c8ed3a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InventoryManager
-  inventory: {fileID: 11400000, guid: c05eee95435ee8c4eb9aac85946d2e67, type: 2}
 --- !u!4 &1720441606
 Transform:
   m_ObjectHideFlags: 0
@@ -12614,6 +12601,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameDifficulty
   current: {fileID: 11400000, guid: 0a1859dc87e184540a0619a1f86e56c4, type: 2}
+--- !u!114 &1720441612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1720441604}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 021e564af8c73dd48b7aacac0162416e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDataInitializer
+  inventory: {fileID: 11400000, guid: c05eee95435ee8c4eb9aac85946d2e67, type: 2}
+  documentLog: {fileID: 11400000, guid: 71fb3e1b3fc84a948adee04822e4e904, type: 2}
 --- !u!1 &1723237138
 GameObject:
   m_ObjectHideFlags: 0

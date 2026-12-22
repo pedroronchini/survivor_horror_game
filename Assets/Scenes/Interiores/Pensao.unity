@@ -4624,6 +4624,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReadableDocument
   document: {fileID: 11400000, guid: 225ec57afde9f264186fa9a2326848dd, type: 2}
+  documentLog: {fileID: 11400000, guid: 71fb3e1b3fc84a948adee04822e4e904, type: 2}
 --- !u!65 &384294350
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -13871,6 +13872,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReadableDocument
   document: {fileID: 11400000, guid: 5433c836401dc1b4bbd8c1975f4d8714, type: 2}
+  documentLog: {fileID: 11400000, guid: 71fb3e1b3fc84a948adee04822e4e904, type: 2}
 --- !u!65 &1123809816
 BoxCollider:
   m_ObjectHideFlags: 0
