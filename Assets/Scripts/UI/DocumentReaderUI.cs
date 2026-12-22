@@ -22,8 +22,6 @@ public class DocumentReaderUI : MonoBehaviour
     {
         closeAction = InputSystem.actions.FindAction("System/Close", throwIfNotFound: true);
 
-        if (gameplayLock == null)
-            gameplayLock = FindAnyObjectByType<GameplayLock>();
 
         SetPanelVisible(false);
     }

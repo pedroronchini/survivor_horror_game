@@ -1,30 +1,49 @@
+using System;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class InventorySlotUI : MonoBehaviour
+public class InventorySlotUI : MonoBehaviour, ISelectHandler
 {
-    [SerializeField] private TextMeshProUGUI textName;
-    [SerializeField] private TextMeshProUGUI textQuantity;
+    [Header("Referências")]
+    [Tooltip("Imagem do item")]
     [SerializeField] private Image icon;
+    [Tooltip("Nome do item")]
+    [SerializeField] private TextMeshProUGUI nameText;
+    [Tooltip("Quantidade (só em itens empilháveis)")]
+    [SerializeField] private TextMeshProUGUI quantityText;
 
-    public void UpdateUI(InventorySlot slot)
+    public InventorySlot Slot { get; private set; }
+
+    public event Action<InventorySlotUI> Selected;
+
+    public void Show(InventorySlot slot)
     {
-        if (slot != null && !slot.IsEmpty)
+        Slot = slot;
+
+        if (slot == null || slot.IsEmpty)
         {
-            textName.text = slot.Item.ItemName;
-            textQuantity.text = slot.Item.IsStackable ? slot.Quantity.ToString() : "";
-            icon.sprite = slot.Item.Icon;
-            icon.enabled = true;
-        }
-        else
-        {
-            textName.text = "";
-            textQuantity.text = "";
-            icon.sprite = null;
-            icon.enabled = false;
+            Clear();
+            return;
         }
 
+        icon.sprite = slot.Item.Icon;
+        icon.enabled = true;
+        nameText.text = slot.Item.ItemName;
+        quantityText.text = slot.Item.IsStackable ? $"x{slot.Quantity}" : "";
+    }
 
+    public void OnSelect(BaseEventData eventData)
+    {
+        Selected?.Invoke(this);
+    }
+
+    private void Clear()
+    {
+        icon.sprite = null;
+        icon.enabled = false;
+        nameText.text = "";
+        quantityText.text = "";
     }
 }
