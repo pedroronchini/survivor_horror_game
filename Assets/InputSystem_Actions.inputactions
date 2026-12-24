@@ -1108,26 +1108,6 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
-                },
-                {
-                    "name": "PreviousTab",
-                    "type": "Button",
-                    "id": "ee294f2b-9f11-4eeb-b7ed-85e98fbf0b23",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "NextTab",
-                    "type": "Button",
-                    "id": "0be121a0-c1de-4888-9ed6-9a1f0cf153a4",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
                 }
             ],
             "bindings": [
@@ -1196,32 +1176,38 @@
                     "action": "Inventory",
                     "isComposite": false,
                     "isPartOfComposite": false
-                },
+                }
+            ]
+        },
+        {
+            "name": "Menu",
+            "id": "d5291684-1c17-46c5-8cb7-6197ebc4864b",
+            "actions": [
                 {
-                    "name": "",
-                    "id": "b2472f6a-f5c7-40ad-a5c6-53d33256b30b",
-                    "path": "<Keyboard>/q",
-                    "interactions": "",
+                    "name": "NextTab",
+                    "type": "Button",
+                    "id": "3094dcc6-17a1-4b81-a947-46d93ea676de",
+                    "expectedControlType": "",
                     "processors": "",
-                    "groups": "",
-                    "action": "PreviousTab",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "8047e641-16ad-42e1-8345-8d85ba2a5b4b",
-                    "path": "<Gamepad>/leftShoulder",
                     "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "PreviousTab",
-                    "isComposite": false,
-                    "isPartOfComposite": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
+                    "name": "PreviousTab",
+                    "type": "Button",
+                    "id": "9dbd2a17-00e2-41a6-a1b1-af9aaf2ef37e",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
                     "name": "",
-                    "id": "47a9c4a7-a738-4b60-ac62-2acf1f805dd2",
+                    "id": "22522d78-b3b2-4291-8596-017e9f80fe5c",
                     "path": "<Keyboard>/e",
                     "interactions": "",
                     "processors": "",
@@ -1232,12 +1218,34 @@
                 },
                 {
                     "name": "",
-                    "id": "25523a14-75ce-4bef-8693-21028c93c585",
+                    "id": "e82bb3cc-e885-48fe-a5db-9eb855b5f853",
                     "path": "<Gamepad>/rightShoulder",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
                     "action": "NextTab",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f3988fb1-b06b-4a9c-b30d-6ca669a13e77",
+                    "path": "<Keyboard>/q",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PreviousTab",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "55293cc2-0814-404d-b5be-1c76e29de621",
+                    "path": "<Gamepad>/leftShoulder",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PreviousTab",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

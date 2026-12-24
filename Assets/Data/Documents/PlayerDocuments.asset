@@ -10,5 +10,5 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 677d83a06f6d95d4c91cb875e6d39c24, type: 3}
-  m_Name: Document Log
+  m_Name: PlayerDocuments
   m_EditorClassIdentifier: Assembly-CSharp::DocumentLog

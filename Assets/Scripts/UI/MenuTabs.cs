@@ -34,8 +34,8 @@ public class MenuTabs : MonoBehaviour
 
     private void Awake()
     {
-        previousTabAction = InputSystem.actions.FindAction("System/PreviousTab", throwIfNotFound: true);
-        nextTabAction = InputSystem.actions.FindAction("System/NextTab", throwIfNotFound: true);
+        previousTabAction = InputSystem.actions.FindAction("Menu/PreviousTab", throwIfNotFound: true);
+        nextTabAction = InputSystem.actions.FindAction("Menu/NextTab", throwIfNotFound: true);
     }
 
     private void Update()
