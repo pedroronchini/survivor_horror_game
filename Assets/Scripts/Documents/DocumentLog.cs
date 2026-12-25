@@ -26,4 +26,6 @@ public class DocumentLog : ScriptableObject
         documents.Add(document);
         Changed?.Invoke();
     }
+
+    public int IndexOf(DocumentData document) => documents.IndexOf(document);
 }

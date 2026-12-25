@@ -14,3 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DocumentData
   title: Bilhete preso ao piano
   body: "Para quem cuidar desta pens\xE3o depois de mim:\n\nRasguei a partitura em tr\xEAs e espalhei os peda\xE7os. Quem conhece esta cidade sabe onde procurar.\n\nS\xF3 a can\xE7\xE3o do caf\xE9 abre o meu cofre de parede. Eu a toquei todas as noites, desde que o velho fechou a cafeteria.\n\nE n\xE3o deixe as m\xE1quinas ouvirem.\n\n\u2014 O dono"
+  location: "Pens\xE3o \xB7 Sala de m\xFAsica"
+  category: Bilhete
