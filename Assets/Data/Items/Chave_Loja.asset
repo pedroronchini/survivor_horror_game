@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: ' Chave da loja'
   description: Chave de metal com a etiqueta da loja da Rua Sul.
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: e2c011f8aa25b664ead53bdc534758cb, type: 3}
   isStackable: 0
   maxStackSize: 1

@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "C\xE9lula de energia"
   description: "C\xE9lula de energia port\xE1til. Alimenta os terminais de registro para salvar o progresso."
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: ee9b0ea006097de4f997073dbf85fda0, type: 3}
   isStackable: 1
   maxStackSize: 5
