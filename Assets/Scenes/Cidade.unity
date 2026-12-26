@@ -11109,6 +11109,10 @@ MonoBehaviour:
   titleText: {fileID: 2072138099}
   bodyText: {fileID: 863750108}
   gameplayLock: {fileID: 0}
+  scanBeam: {fileID: 357325712}
+  paper: {fileID: 1317575124}
+  savedLine: {fileID: 2035237380}
+  scanDuration: 1.2
 --- !u!114 &1376233050
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16229,8 +16233,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -230, y: -470}
-  m_SizeDelta: {x: 460, y: 40}
+  m_AnchoredPosition: {x: -160, y: -470}
+  m_SizeDelta: {x: 600, y: 40}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2035237382
 MonoBehaviour:
@@ -16252,7 +16256,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "> digitalizado \xB7 salvo em ARQUIVOS;"
+  m_text: "> digitalizado \xB7 salvo em ARQUIVOS"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 92e3e1c2e53afd945b2ac9a103da658e, type: 2}
   m_sharedMaterial: {fileID: 2301069546157232472, guid: 92e3e1c2e53afd945b2ac9a103da658e, type: 2}
