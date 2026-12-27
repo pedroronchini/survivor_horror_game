@@ -51,6 +51,22 @@ public class InventoryData : ScriptableObject
         return true;
     }
 
+    public bool Contains(ItemData item) => item != null && FindSlotWith(item) != null;
+
+    public bool TryRemove(ItemData item)
+    {
+        if (item == null) return false;
+
+        InventorySlot slot = FindSlotWith(item);
+
+        if (slot == null) return false;
+
+        slot.RemoveOne();
+        Changed?.Invoke();
+
+        return true;
+    }
+
     private InventorySlot FindStackSlot(ItemData item)
     {
         foreach (var slot in slots)
@@ -67,6 +83,17 @@ public class InventoryData : ScriptableObject
         foreach (var slot in slots)
         {
             if (slot.IsEmpty)
+                return slot;
+        }
+
+        return null;
+    }
+
+    private InventorySlot FindSlotWith(ItemData item)
+    {
+        foreach (var slot in slots)
+        {
+            if (slot.Item == item)
                 return slot;
         }
 

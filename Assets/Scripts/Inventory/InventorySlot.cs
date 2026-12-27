@@ -13,8 +13,20 @@ public class InventorySlot
         Quantity = quantity;
     }
 
-    public void AddOne()
+    public void AddOne() => Quantity++;
+
+    public void RemoveOne()
     {
-        Quantity++;
+        Quantity--;
+
+        if (Quantity > 0) return;
+
+        Clear();
+    }
+
+    public void Clear()
+    {
+        Item = null;
+        Quantity = 0;
     }
 }
