@@ -3153,6 +3153,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
   item: {fileID: 11400000, guid: 8668cbd607d86834e82b79f6a941cbc3, type: 2}
   inventory: {fileID: 11400000, guid: c05eee95435ee8c4eb9aac85946d2e67, type: 2}
+  messages: {fileID: 11400000, guid: 4bc200793e6ce8248b5c34dccb9235c0, type: 2}
+  inventoryFullMessage: "O invent\xE1rio est\xE1 cheio."
   easyOnly: 0
 --- !u!65 &218928374
 BoxCollider:
@@ -18296,6 +18298,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
   item: {fileID: 11400000, guid: f519137304a99c04bae6a58e5ae5da53, type: 2}
   inventory: {fileID: 11400000, guid: c05eee95435ee8c4eb9aac85946d2e67, type: 2}
+  messages: {fileID: 11400000, guid: 4bc200793e6ce8248b5c34dccb9235c0, type: 2}
+  inventoryFullMessage: "O invent\xE1rio est\xE1 cheio."
   easyOnly: 0
 --- !u!65 &1437871595
 BoxCollider:
@@ -18961,6 +18965,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
   item: {fileID: 11400000, guid: 8668cbd607d86834e82b79f6a941cbc3, type: 2}
   inventory: {fileID: 11400000, guid: c05eee95435ee8c4eb9aac85946d2e67, type: 2}
+  messages: {fileID: 11400000, guid: 4bc200793e6ce8248b5c34dccb9235c0, type: 2}
+  inventoryFullMessage: "O invent\xE1rio est\xE1 cheio."
   easyOnly: 1
 --- !u!65 &1521489925
 BoxCollider:
@@ -26950,6 +26956,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
   item: {fileID: 11400000, guid: 2afa20c4b9652d64eb5af7ab2dba7404, type: 2}
   inventory: {fileID: 11400000, guid: c05eee95435ee8c4eb9aac85946d2e67, type: 2}
+  messages: {fileID: 11400000, guid: 4bc200793e6ce8248b5c34dccb9235c0, type: 2}
+  inventoryFullMessage: "O invent\xE1rio est\xE1 cheio."
   easyOnly: 0
 --- !u!65 &2060244870
 BoxCollider:

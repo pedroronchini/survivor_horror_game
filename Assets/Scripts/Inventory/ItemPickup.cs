@@ -7,6 +7,11 @@ public class ItemPickup : MonoBehaviour, IInteractable
     [SerializeField] private ItemData item;
     [Tooltip("Mochila do jogador (asset PlayerInventory).")]
     [SerializeField] private InventoryData inventory;
+    [Tooltip("Canal das mensagens na tela (asset MessageChannel).")]
+    [SerializeField] private MessageChannel messages;
+    [Tooltip("Mensagem mostrada quando não há espaço no inventário.")]
+    [SerializeField] private string inventoryFullMessage = "O inventário está cheio.";
+
     [Header("Dificuldade")]
     [Tooltip("Item extra: só aparece no Fácil.")]
     [SerializeField] private bool easyOnly;
@@ -28,8 +33,11 @@ public class ItemPickup : MonoBehaviour, IInteractable
     {
         if (item == null || inventory == null) return;
 
-        // TODO: avisar "mochila cheia" na tela
-        if (!inventory.TryAdd(item)) return;
+        if (!inventory.TryAdd(item))
+        {
+            if (messages != null) messages.Raise(inventoryFullMessage);
+            return;
+        }
 
         Destroy(gameObject);
     }
