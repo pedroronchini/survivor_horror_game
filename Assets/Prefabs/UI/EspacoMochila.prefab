@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3390630852059923504}
   - component: {fileID: 7913937735081269021}
   - component: {fileID: 1835954492208011036}
+  - component: {fileID: -2165668461476407752}
   m_Layer: 5
   m_Name: EspacoMochila
   m_TagString: Untagged
@@ -155,6 +156,18 @@ MonoBehaviour:
   icon: {fileID: 5671802210277414855}
   nameText: {fileID: 3811879278381023076}
   quantityText: {fileID: 5539926707491070490}
+--- !u!114 &-2165668461476407752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2199254556490946209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4acfc8fe179b17e47afb165eaf1bdd81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectOnHover
 --- !u!1 &7571913517696033144
 GameObject:
   m_ObjectHideFlags: 0

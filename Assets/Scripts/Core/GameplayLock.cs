@@ -60,5 +60,13 @@ public class GameplayLock : MonoBehaviour
 
         if (cameraInput != null)
             cameraInput.enabled = !isLocked;
+
+        ApplyCursor(isLocked);
+    }
+
+    private void ApplyCursor(bool isFree)
+    {
+        Cursor.lockState = isFree ? CursorLockMode.None : CursorLockMode.Locked;
+        Cursor.visible = isFree;
     }
 }

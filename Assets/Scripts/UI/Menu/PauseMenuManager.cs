@@ -49,9 +49,5 @@ public class PauseMenuManager : MonoBehaviour
                 gameplayLock.Unlock(this);
             }
         }
-
-        // Libera o cursor para poder clicar no painel enquanto pausado
-        Cursor.lockState = paused ? CursorLockMode.None : CursorLockMode.Locked;
-        Cursor.visible = paused;
     }
 }
